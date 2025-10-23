@@ -53,5 +53,4 @@ public class FelineTest {
 
         assertEquals(1, kittensCount);
     }
-
 }
