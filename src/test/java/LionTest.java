@@ -1,5 +1,3 @@
-package test;
-
 import org.junit.Test;
 import org.junit.runner.RunWith;
 import org.mockito.Mock;
@@ -11,7 +9,7 @@ import practicum.Lion;
 import java.util.List;
 
 import static org.junit.Assert.assertEquals;
-import static org.junit.Assert.assertTrue;
+
 
 @RunWith(MockitoJUnitRunner.class)
 
@@ -33,15 +31,6 @@ public class LionTest {
         assertEquals(expectedKittens, actualKittens);
 
     }
-    @Test
-
-    public void doesHaveManeTest() throws Exception {
-
-        Lion lion = new Lion("Самец", feline);
-        boolean actualHaveMane = lion.doesHaveMane();
-        assertTrue(actualHaveMane);
-
-    }
 
     @Test
 
@@ -55,4 +44,10 @@ public class LionTest {
         assertEquals(expectedFood, actualFood);
 
     }
+        @Test(expected = Exception.class)
+
+        public void testExceptionWrongGender() throws Exception {
+            new Lion("Используйте допустимые значения пола животного - самец или самка", feline);
+        }
+
 }

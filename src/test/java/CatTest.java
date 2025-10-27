@@ -1,6 +1,3 @@
-package test;
-
-
 import org.junit.Test;
 import org.junit.runner.RunWith;
 import org.mockito.Mock;
@@ -9,12 +6,16 @@ import org.mockito.junit.MockitoJUnitRunner;
 import practicum.Cat;
 import practicum.Feline;
 
+
 import java.util.List;
+
+
 
 import static org.junit.Assert.assertEquals;
 
 @RunWith(MockitoJUnitRunner.class)
-    public class CatMyaTest {
+
+    public class CatTest {
 
 
     @Mock

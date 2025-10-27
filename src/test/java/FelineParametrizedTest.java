@@ -1,4 +1,3 @@
-package test;
 
 import org.junit.Test;
 import org.junit.runner.RunWith;
@@ -8,6 +7,7 @@ import practicum.Feline;
 import static org.junit.Assert.assertEquals;
 
 @RunWith(Parameterized.class)
+
 public class FelineParametrizedTest {
     private int kittensCount;
     private int expectedKittensCount;
